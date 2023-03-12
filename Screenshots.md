@@ -15,4 +15,4 @@ There are separate forms to watch stack, zeropage or any random part of the memo
 ### Memory edit    
 ![edit memory ](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502edit_mem.png?raw=true)  
 ### Set registers   
-![set registers ](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502set_register.png?raw=true)  
+![set registers ](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502_set_register.png?raw=true)  
