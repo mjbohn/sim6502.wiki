@@ -12,3 +12,7 @@ There are separate forms to watch stack, zeropage or any random part of the memo
 ![zero page](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502zp.png?raw=true)  
 ### Memory range    
 ![memory range](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502mr.png?raw=true)
+### Memory edit    
+![edit memory ](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502edit_mem.png?raw=true)  
+### Set registers   
+![set registers ](https://github.com/mjbohn/sim6502/blob/master/Screenshots/6502set_register.png?raw=true)  
