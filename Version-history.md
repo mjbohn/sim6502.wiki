@@ -1,5 +1,11 @@
+### v0.13.0  
+First unit tests with NUnit implemented
 
+### v0.12.0  
+Switch from case statement to reflection to call command methods.  
 
+### v0.11.0  
+Version was not tagged :-\  
 ### v0.1.0 - v0.10.0
   GUI and basic functionality
   
